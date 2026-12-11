@@ -1,0 +1,87 @@
+:root {
+    --bg: #f3f5fb;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --primary: #4f46e5;
+    --primary-dark: #4338ca;
+    --danger: #dc2626;
+    --danger-dark: #b91c1c;
+    --success-bg: #dcfce7;
+    --success: #166534;
+    --border: #e5e7eb;
+    --radius: 12px;
+    --shadow: 0 4px 18px rgba(31, 41, 55, .08);
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.5;
+}
+main { flex: 1; padding-top: 28px; padding-bottom: 40px; }
+.container { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+.topbar { background: linear-gradient(90deg, var(--primary), #7c3aed); color: #fff; box-shadow: var(--shadow); }
+.topbar__inner { display: flex; align-items: center; height: 64px; }
+.brand { font-weight: 700; font-size: 1.1rem; }
+
+h1 { margin: 0; font-size: 1.6rem; }
+.page-head { margin-bottom: 18px; }
+.card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 26px; }
+
+/* Onglets de mode */
+.tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+.tab {
+    padding: 8px 16px; border-radius: 999px; background: #fff; border: 1px solid var(--border);
+    color: var(--text); text-decoration: none; font-weight: 600; font-size: .9rem;
+}
+.tab:hover { background: #f3f4f6; }
+.tab--active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+/* Boutons */
+.btn {
+    display: inline-block; padding: 10px 18px; border: 1px solid transparent; border-radius: 8px;
+    font-size: .95rem; font-weight: 600; text-decoration: none; cursor: pointer;
+    transition: background .15s, transform .05s; font-family: inherit;
+}
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--primary); color: #fff; }
+.btn--primary:hover { background: var(--primary-dark); }
+.btn--ghost { background: #fff; color: var(--text); border-color: var(--border); }
+.btn--ghost:hover { background: #f3f4f6; }
+
+/* Formulaire */
+.form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.field, .captcha { margin-bottom: 18px; display: flex; flex-direction: column; }
+label { font-weight: 600; margin-bottom: 6px; font-size: .92rem; }
+input[type="text"], input[type="email"], textarea {
+    padding: 11px 14px; border: 1px solid var(--border); border-radius: 8px;
+    font-size: .95rem; background: #fff; font-family: inherit; resize: vertical;
+}
+input:focus, textarea:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(79, 70, 229, .15); }
+.field--error input, .field--error textarea { border-color: var(--danger); background: #fef2f2; }
+.error { color: var(--danger-dark); margin-top: 5px; font-size: .83rem; }
+.form__actions { display: flex; justify-content: flex-end; margin-top: 8px; }
+
+/* CAPTCHA */
+.captcha { padding: 16px; border: 1px dashed var(--border); border-radius: 10px; background: #fafafa; }
+.captcha__box { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.captcha__box img { border: 1px solid var(--border); border-radius: 10px; background: #fff; max-width: 100%; height: auto; }
+.captcha.field--error { border-color: var(--danger); background: #fef2f2; }
+
+/* Résultat */
+.alert { padding: 14px 18px; border-radius: 10px; margin-bottom: 20px; font-weight: 600; }
+.alert--success { background: var(--success-bg); color: var(--success); border: 1px solid #86efac; }
+.recap { list-style: none; padding: 0; margin: 0 0 20px; border: 1px solid var(--border); border-radius: 10px; }
+.recap li { display: flex; justify-content: space-between; padding: 12px 16px; border-bottom: 1px solid var(--border); gap: 16px; }
+.recap li:last-child { border-bottom: none; }
+.recap span { color: var(--muted); }
+.recap strong { text-align: right; word-break: break-word; }
+
+.footer { text-align: center; padding: 18px 0; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--border); background: #fff; }
+
+@media (max-width: 600px) {
+    .form__row { grid-template-columns: 1fr; gap: 0; }
+    h1 { font-size: 1.3rem; }
+}

@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--ink:#17233b;--muted:#8290a6;--blue:#4263eb;--blue-dark:#304ed0;--line:#e8edf5}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);background:radial-gradient(circle at 12% 8%,#e8edff 0,transparent 28%),radial-gradient(circle at 90% 80%,#e9f5ff 0,transparent 25%),#f4f6fb;font-family:'DM Sans',sans-serif}
+.page{width:min(100% - 40px,980px);min-height:100vh;margin:auto;display:flex;flex-direction:column}
+.topbar{height:86px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none;font:800 21px 'Manrope',sans-serif;letter-spacing:-1px}
+.brand-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:12px;color:#fff;background:linear-gradient(145deg,#6682ff,#3856d9);box-shadow:0 6px 14px #4263eb40}
+.brand-light{color:var(--blue)}
+.top-label{color:#7e8ba2;font-size:11px;font-weight:700;letter-spacing:1.1px}
+.login-card,.profile-card{width:min(100%,470px);margin:6vh auto auto;padding:42px 45px;background:#fff;border:1px solid #edf0f7;border-radius:24px;box-shadow:0 24px 70px #263d7312}
+.lock-icon{width:49px;height:49px;display:grid;place-items:center;border-radius:16px;background:#edf1ff;color:var(--blue);font-size:27px}
+.eyebrow{margin:23px 0 8px;color:var(--blue);font-size:10px;font-weight:700;letter-spacing:1.7px;text-transform:uppercase}
+h1{margin:0;font:800 34px 'Manrope',sans-serif;letter-spacing:-1.3px}
+h1 span{color:var(--blue)}
+.intro{margin:10px 0 27px;color:var(--muted);font-size:13px;line-height:1.7}
+.field{margin-bottom:18px}
+.field label{display:block;margin-bottom:8px;font-size:12px;font-weight:700}
+.field input{width:100%;height:48px;padding:0 14px;border:1px solid #e2e8f1;border-radius:10px;outline:none;background:#fbfcff;color:var(--ink);font:13px 'DM Sans',sans-serif;transition:.2s}
+.field input:focus{border-color:#8da1ff;box-shadow:0 0 0 4px #4263eb12;background:#fff}
+.field input::placeholder{color:#aab3c1}
+.submit-button,.logout-button{width:100%;height:49px;display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:10px;background:var(--blue);color:#fff;font:700 13px 'DM Sans',sans-serif;cursor:pointer;transition:.2s}
+.submit-button:hover,.logout-button:hover{background:var(--blue-dark);transform:translateY(-1px)}
+.submit-button span{font-size:17px}
+.alert{margin:0 0 17px;padding:12px 14px;border:1px solid #f5d4d7;border-radius:10px;background:#fff4f4;color:#b83e49;font-size:12px}
+.demo-info{display:flex;flex-direction:column;gap:6px;margin-top:23px;padding:14px 16px;border:1px dashed #dce3f1;border-radius:11px;background:#fafbff;color:#7f8ba0;font-size:11px}
+.demo-info strong{margin-bottom:2px;color:#53627a;font-size:11px}
+.profile-card{width:min(100%,590px);overflow:hidden;padding:0}
+.profile-banner{height:105px;background:linear-gradient(115deg,#506df0,#8aa0ff)}
+.profile-content{padding:0 42px 38px}
+.profile-avatar{width:70px;height:70px;margin-top:-35px;display:grid;place-items:center;border:5px solid #fff;border-radius:22px;background:#e9edff;color:var(--blue);font:800 27px 'Manrope',sans-serif}
+.profile-content .eyebrow{margin-top:20px}
+.profile-content h1{font-size:29px}
+.account-box{margin:24px 0 20px;padding:5px 17px;border:1px solid var(--line);border-radius:13px}
+.account-row{display:flex;justify-content:space-between;gap:15px;padding:14px 0;border-bottom:1px solid #f0f2f7;font-size:12px}
+.account-row:last-child{border:0}
+.account-row span{color:#8a97aa}
+.account-row strong{text-align:right;overflow-wrap:anywhere}
+.status{display:flex;align-items:center;gap:7px;color:#15945d}
+.status i{width:7px;height:7px;border-radius:50%;background:#20bd7d}
+.logout-button{background:#fff;color:#d04d59;border:1px solid #f0dadd}
+.logout-button:hover{background:#fff3f4;color:#b93643}
+.private-note{margin:14px 0 0;color:#9ba6b7;text-align:center;font-size:10px}
+footer{margin-top:auto;padding:28px 0 20px;color:#a0aabc;text-align:center;font-size:10px}
+footer span{padding:0 5px;color:var(--blue)}
+@media(max-width:600px){.page{width:min(100% - 24px,980px)}.topbar{height:68px}.top-label{font-size:9px}.login-card{margin-top:4vh;padding:32px 23px}.profile-content{padding:0 22px 28px}.account-row{align-items:flex-start;flex-direction:column;gap:5px}.account-row strong{text-align:left}h1{font-size:29px}}
